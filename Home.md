@@ -8,4 +8,4 @@ To get a summary of images from a cloud database, you must ensure that the ENV k
 
 ## Targets
 
-Please take a loot at our [https://github.com/rands0n/vufer/wiki/Managing-Targets](next page) about targets.
+Please take a loot at our [next page](https://github.com/rands0n/vufer/wiki/Managing-Targets) about targets.
