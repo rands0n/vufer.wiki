@@ -11,6 +11,26 @@ end
 
 ## Summary
 
+This methods returns a summary of a specific image in a database.
+
+```ruby
+Vufer::Target.summar('2097ce564b7248038b2565671f3f9a1a')
+
+#{
+#  "active_flag": true,
+#  "current_month_recos": 0,
+#  "database_name": "Arpia",
+#  "previous_month_recos": 0,
+#  "result_code": "Success",
+#  "status": "success",
+#  "target_name": "UID:51-PID:188-",
+#  "total_recos": 0,
+#  "tracking_rating": 0,
+#  "transaction_id": "4058769350754baaa2fdfa11afe2040d",
+#  "upload_date": "2019-11-18"
+#}
+```
+
 ## Create
 
 You can add targets to a Cloud Database using the Vuforia Web Services REST API using Vufer.
