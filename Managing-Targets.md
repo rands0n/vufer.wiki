@@ -14,7 +14,7 @@ end
 This methods returns a summary of a specific image in a database.
 
 ```ruby
-Vufer::Target.summar('2097ce564b7248038b2565671f3f9a1a')
+Vufer::Target.summary('2097ce564b7248038b2565671f3f9a1a')
 
 #{
 #  "active_flag": true,
