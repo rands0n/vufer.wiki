@@ -119,3 +119,36 @@ Vufer::Target.update('2097ce564b7248038b2565671f3f9a1a', 'new name')
   "transaction_id": "76e2f919f6814f3b914401bfd251b893"
 }
 ```
+
+## Dups
+
+Review all duplicates targets from the database. It expectes an ID of the target.
+
+```ruby
+Vufer::Target.dups('8c6f38cd1a084adf92aad3541c83db37')
+```
+
+```json
+{
+  "result_code": "Success",
+  "similar_targets": [
+    "ffeec4fb1276440db68b73f815356f3e"
+  ],
+  "transaction_id": "515759b2c4e84766a93c85ff24926032"
+}
+```
+
+## Destroy
+
+Removes a specific ID from the database. It expects an ID of the target.
+
+```ruby
+Vufer::Target.destroy('2097ce564b7248038b2565671f3f9a1a')
+```
+
+```json
+{
+  "result_code": "Success",
+  "transaction_id": "3fdec476233146d39b1a6c971721f559"
+}
+```
